@@ -1,15 +1,15 @@
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
 ## On your raspberry pi: 
-1 Open a terminal (Ctrl+Alt+T)
-2 cd /home/pi
-3 git clone https://github.com/martintanler/beechecker.git
-4 sudo bash setup.sh
-5 python3 ./beechecker
-6 sudo apt install gnome-schedule
+1. Open a terminal (Ctrl+Alt+T)
+2. cd /home/pi
+3. git clone https://github.com/martintanler/beechecker.git
+4. sudo bash setup.sh
+5. python3 ./beechecker
+6. sudo apt install gnome-schedule
 
-7 Open startmenu -> system -> scheduled tasks
-8 Add new task with command: python3 ./beechecker/readsensors.py
+7. Open startmenu -> system -> scheduled tasks
+8. Add new task with command: python3 ./beechecker/readsensors.py
 
 ## Visit [https://beechecker.tk](https://beechecker.tk) in order to see your logged data or configure some alarm ;-)
 
