@@ -4,7 +4,7 @@
 1. Open a terminal (Ctrl+Alt+T)
 2. cd /home/pi
 3. git clone https://github.com/martintanler/beechecker.git
-4. sudo bash setup.sh
+4. sudo bash ./beechecker/setup.sh
 5. python3 ./beechecker
 6. sudo apt install gnome-schedule
 
