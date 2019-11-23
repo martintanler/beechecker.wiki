@@ -9,7 +9,7 @@
 6. sudo apt install gnome-schedule
 
 7. Open startmenu -> system -> scheduled tasks
-8. Add new task with command: python3 ./beechecker/readsensors.py
+8. Add new scheduled task (command: python3 ./beechecker/readsensors.py) 
 
 ## Visit [https://beechecker.tk](https://beechecker.tk) in order to see your logged data or configure some alarm ;-)
 
