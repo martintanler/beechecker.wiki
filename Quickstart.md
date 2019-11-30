@@ -5,7 +5,7 @@ If you need to connect via WLAN see [https://www.raspberrypi-spy.co.uk/2017/04/m
 
 ## Installation
 We propose two ways to install rasbpian on your raspberry pi. A detailed description can also be found on 
-[stackexchange.com](https://raspberrypi.stackexchange.com/questions/15192/installing-raspbian-from-noobs-without-display)[https://raspberrypi.stackexchange.com/questions/15192/installing-raspbian-from-noobs-without-display].
+[stackexchange.com](https://raspberrypi.stackexchange.com/questions/15192/installing-raspbian-from-noobs-without-display).
 
 ### Install raspbian by means of VNC-Viewer
 VNC-Viewer allows one to remote connect to the raspbarry pi (similar to windows remote desktop). 
