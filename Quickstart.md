@@ -2,6 +2,8 @@
 See [https://www.raspberrypi.org/documentation/installation/noobs.md](https://www.raspberrypi.org/documentation/installation/noobs.md)
 
 If you need to connect via WLAN see [https://raspberrypi.stackexchange.com/questions/54789/preconfigure-noobs-for-wifi](https://raspberrypi.stackexchange.com/questions/54789/preconfigure-noobs-for-wifi)
+or [https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/](https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/) (german).
+
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
 ## On your raspberry pi: 
