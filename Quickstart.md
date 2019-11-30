@@ -1,8 +1,7 @@
 ## You need a (micro) sd card containing an installation of noobs
 See [https://www.raspberrypi.org/documentation/installation/noobs.md](https://www.raspberrypi.org/documentation/installation/noobs.md)
 
-If you need to connect via WLAN see [https://raspberrypi.stackexchange.com/questions/54789/preconfigure-noobs-for-wifi](https://raspberrypi.stackexchange.com/questions/54789/preconfigure-noobs-for-wifi)
-or [https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/](https://pi-buch.info/wlan-schon-vor-der-installation-konfigurieren/) (german).
+If you need to connect via WLAN see [https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf](https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/).
 
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
