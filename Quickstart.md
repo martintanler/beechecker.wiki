@@ -4,7 +4,7 @@ See [https://www.raspberrypi.org/documentation/installation/noobs.md](https://ww
 If you need to connect via WLAN see [https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf](https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/).
 
 ## Raspbian Installation
-We propose two ways to install rasbpian on your raspberry pi. A detailed description can also be found on 
+We propose the install rasbpian on your raspberry pi via VNC. A detailed description can also be found on 
 [stackexchange.com](https://raspberrypi.stackexchange.com/questions/15192/installing-raspbian-from-noobs-without-display).
 
 ### Install raspbian by means of VNC-Viewer
@@ -15,19 +15,12 @@ VNC-Viewer allows one to remote connect to the raspbarry pi (similar to windows 
 
 `runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 vncinstall`
 
-
+!--
 ### Install raspbian silently
 Without any interaction on boot of the raspberry pi.
 1. Modify the file **recovery.cmdline**: add **silentinstall**
 `runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 silentinstall`
-
-2. Modify 
-
-
-
-
-
-
+-->
 
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
