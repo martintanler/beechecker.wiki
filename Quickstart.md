@@ -1,3 +1,5 @@
+## You need a (micro) sd card containing an installation of noobs
+See [https://www.raspberrypi.org/documentation/installation/noobs.md](https://www.raspberrypi.org/documentation/installation/noobs.md)
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
 ## On your raspberry pi: 
