@@ -15,13 +15,6 @@ VNC-Viewer allows one to remote connect to the raspbarry pi (similar to windows 
 
 `runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 vncinstall`
 
-!--
-### Install raspbian silently
-Without any interaction on boot of the raspberry pi.
-1. Modify the file **recovery.cmdline**: add **silentinstall**
-`runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 silentinstall`
--->
-
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
 ## On your raspberry pi: 
