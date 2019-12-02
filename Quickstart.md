@@ -19,9 +19,15 @@ Unfortunately I didn't manage to start my raspberry in vnc mode again. That is, 
 
 (yes I know this is a drawback after having installed noobs via VNC -> if anyone has a better solution, feel free to contact me ;-)). 
 
+#### Enable VNC ... again :-)
+1. On your Raspberry Pi, boot into the graphical desktop.
+2. Select Menu > Preferences > Raspberry Pi Configuration > Interfaces.
+3. Enable VNC.
+
 
 ## Create an account
  at [https://beechecker.tk](https://beechecker.tk)
+
 ## On your raspberry pi: 
 1. Open a terminal (Ctrl+Alt+T)
 2. cd /home/pi
