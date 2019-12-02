@@ -15,7 +15,9 @@ VNC-Viewer allows one to remote connect to the raspbarry pi (similar to windows 
 `runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 vncinstall`
 
 ### After setup...
-Unfortunately I didn't manage to start my raspberry in vnc mode again. It looks like there is dialog open after startup that needs some user driven interaction in order to finish the raspbian setup (country code, wifi settings, ...). That is, it seems necessary to connect the raspberry to some monitor (TV) by means of a HDMI cable (yes I know this is a drawback after having installed noobs via VNC -> if anyone has a better solution, feel free to inform me ;-)). 
+Unfortunately I didn't manage to start my raspberry in vnc mode again. That is, it seems necessary to connect the raspberry to some monitor (TV) by means of a HDMI cable or connect via ssh (this is not covered here)  
+
+(yes I know this is a drawback after having installed noobs via VNC -> if anyone has a better solution, feel free to contact me ;-)). 
 
 
 ## Create an account
