@@ -4,7 +4,7 @@ See [https://www.raspberrypi.org/documentation/installation/noobs.md](https://ww
 If you need to connect via WLAN see [https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf](https://www.raspberrypi-spy.co.uk/2017/04/manually-setting-up-pi-wifi-using-wpa_supplicant-conf/).
 
 ## Raspbian Installation
-We propose the install rasbpian on your raspberry pi via VNC. A detailed description can also be found on 
+We propose the install rasbpian on your raspberry pi via VNC. A detailed description can be found at 
 [stackexchange.com](https://raspberrypi.stackexchange.com/questions/15192/installing-raspbian-from-noobs-without-display).
 
 ### Install raspbian by means of a simple HDMI cable and a monitor
