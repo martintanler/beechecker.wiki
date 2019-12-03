@@ -14,7 +14,7 @@ Connect your raspberry to a monitor and boot it. The rest is straightforward :-)
 VNC-Viewer allows one to remote connect to the raspbarry pi (similar to windows remote desktop). 
 
 1. Download and install [https://www.realvnc.com/de/connect/download/viewer/] (VNC-Viewer)
-2. Modify the file recovery.cmdline: add **vncinstall**
+2. Modify the file recovery.cmdline (on the root of your micro-sd): add **vncinstall**
 `runinstaller quiet ramdisk_size=32768 root=/dev/ram0 init=/init vt.cur_default=1 elevator=deadline sdhci.debug_quirks2=4 vncinstall`
 
 ### After setup...
