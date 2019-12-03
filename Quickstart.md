@@ -38,7 +38,7 @@ Unfortunately I didn't manage to start my raspberry in vnc mode again. That is, 
 4. sudo bash ./beechecker/setup.sh
 5. python3 ./beechecker
 6. crontab -e
-6.1. add the following line at the bottom '*/30 * * * * python3 ./beechecker/readsensors.py #send data in 30 min interval'
+6.1. add the following line at the bottom  `*/30 * * * * python3 ./beechecker/readsensors.py #send data (30 min interval)`
 
 7. Open startmenu -> system -> scheduled tasks
 8. Add new scheduled task (command: python3 ./beechecker/readsensors.py) 
