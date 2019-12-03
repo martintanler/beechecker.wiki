@@ -41,7 +41,6 @@ Unfortunately I didn't manage to start my raspberry in vnc mode again. That is, 
 6.1. add the following line at the bottom: `*/30 * * * * python3 ./beechecker/readsensors.py #send data (30 min interval)`
 
 7. Open startmenu -> system -> scheduled tasks
-8. Add new scheduled task (command: python3 ./beechecker/readsensors.py) 
 
 ## Visit [https://beechecker.tk](https://beechecker.tk) in order to see your logged data or configure some alarm ;-)
 
